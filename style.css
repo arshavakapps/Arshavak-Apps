@@ -10,10 +10,23 @@
 @media(max-width:760px){.art{background-size:max(697px,130vw) auto;background-position:calc(50% - max(66px,12vw)) 16px}}
 @media(max-width:390px){.art{background-size:610px auto;background-position:calc(50% - 57px) 8px}}
 
-.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:450px}
-.actions a{min-height:70px;text-align:left;padding:8px 5px;line-height:1.35}
-.actions a small{display:block;margin-top:3px;font-size:12px;font-weight:400;color:inherit}
-.actions svg{flex:none}
-@media(max-width:960px){.actions a small{font-size:11px}}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:490px}
+.actions a{min-height:76px;text-align:left;padding:11px 8px;line-height:1.35;gap:10px}
+.actions strong{display:block;font-size:17px;font-weight:700}
+.actions a small{display:block;margin-top:4px;font-size:13px;font-weight:500;color:inherit}
+.actions svg{flex:none;width:23px;height:23px}
+.actions .primary,.actions .primary:visited{background:#076447;color:#fff;box-shadow:0 3px 7px #08432d24}
+.actions .primary:hover,.actions .primary:focus-visible{background:#054732;color:#fff}
+.actions .primary:active{background:#033a29}
+@media(min-width:761px) and (max-width:1000px),(max-width:465px){
+.actions a{flex-direction:column;text-align:center;gap:5px}
+.actions strong{font-size:16px}
+.actions a small{font-size:12px}
+}
 @media(max-width:760px){.actions{margin-inline:auto}}
-@media(max-width:400px){.actions a{flex-direction:column;gap:4px;text-align:center}.actions a small{font-size:10px}}
+@media(max-width:370px){
+.actions{grid-template-columns:1fr;gap:10px}
+.actions a{flex-direction:row;text-align:left;gap:14px}
+.actions a span{min-width:158px}
+.actions a small{font-size:13px}
+}
