@@ -5,7 +5,7 @@ A static GitHub Pages site for Anglabodha by Dilip Adhikari.
 ## Publish
 
 1. Create a GitHub repository named Arshavak-Apps. For GitHub Free, choose Public.
-2. Unpack the website archive. Upload its contents at the repository root, including the unopened Anglabodha-6.1.zip. Commit to main.
+2. Unpack the website archive. Upload its contents at the repository root, including the unopened Anglabodha-6.2.zip. Commit to main.
 3. In Settings → Pages select Deploy from a branch, main and / (root). Save.
 4. Use Visit site in Pages once publishing finishes. Test Download APK and Open Web App.
 
